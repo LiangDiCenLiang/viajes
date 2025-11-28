@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Grenze+Gotisch:wght@500&family=Playfair+Display:wght@700&display=swap");
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+}
+
+body{
+	font-family: "Playfair Display", serif;
+    font-weight: 700;
+    font-style: normal;
+  	font-size: 15px;
+  	margin: 0px;
+}
+h1{
+    font-family: "Grenze Gotisch", serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 50px;
+}
+h2,h3{
+	font-family:"Pinyon Script", cursive;
+  	font-weight: 400;
+  	font-style: normal;
+    font-size: 35px;
+}
+a{
+	text-decoration: none;
+}
+.center{
+	text-align: center;
+	margin-bottom: 30px;
+}
+.web{
+	justify-content: center;
+	display: flex;
+	margin: 20px;
+}
+#link{
+	padding: 30px;
+	background-color: lightgrey;
+}

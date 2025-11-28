@@ -1,0 +1,11 @@
+.button{
+	background-color: lightcoral;
+	color: black;
+	padding: 15px 20px;
+	border-radius: 5px;
+	font-weight:bold;
+	border-bottom: 40px;
+}
+.button:hover{
+	background-color: coral;
+	color: whitesmoke;
